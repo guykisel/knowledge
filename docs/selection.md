@@ -18,6 +18,8 @@ The third case can hide the second. Test the source-only change separately. When
 
 [GitHub Actions path filters](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax) are one way to choose which changes launch a workflow. A project might already have a separate full check. Find out where it runs and whether it finishes [before the release decision](time.md).
 
+For configuration checks, a different omission is possible: each setting was tested, but [a critical combination was missing](pairwise.md).
+
 ## Another place to look
 
 Suppose a safety inspection covers every machine in a service log. A newly installed machine that has never been serviced may be absent. Compare the log with an independently maintained equipment inventory, then investigate discrepancies. A retired machine can legitimately appear on one list only.

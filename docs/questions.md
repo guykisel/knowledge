@@ -17,6 +17,8 @@ Only A and B are mandatory for this particular screen. C and D are tracked in a 
 
 Run the fast check against B. If it catches B, it has demonstrated both required catches. If it misses B, keep the slow check or find another way to catch B. Filling any of the other three blanks leaves this choice unresolved.
 
+[When two explanations fit every timing result](aliasing.md), the same approach helps choose a run where they disagree.
+
 ## Change the decision
 
 If C becomes mandatory too, a miss on B still rules out using the fast check alone. A catch on B is no longer sufficient. The next useful run depends on what happened in the previous one.

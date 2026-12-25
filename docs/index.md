@@ -16,6 +16,10 @@ A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. A
 | The reply never arrived. Is it safe to try again? | [Separate attempts from effects](retries.md) |
 | Nobody edited the file. Why did its bytes change? | [Compare Git attributes and Perforce file types](policy.md) |
 
+## Designing a test
+
+[Four runs can cover every pair of settings](pairwise.md) and still leave [two explanations for a slowdown](aliasing.md). Follow the same example from software testing into experimental design.
+
 ## How ideas travel
 
 - [Testing an analogy](analogies.md) takes a puzzle designer’s question into an equipment rental shop.

@@ -22,6 +22,12 @@ These are starting points for checking specific claims. The examples in this col
 - [Git: gitattributes](https://git-scm.com/docs/gitattributes). Read the `text` and `eol` sections together. Attributes, configuration and stored bytes affect the result.
 - [Perforce: p4 typemap](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_typemap.html) and [p4 client](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_client.html). Compare when a type gets assigned with the workspace’s `LineEnd` behavior. See [policy changes](policy.md).
 
+## Test coverage and experimental design
+
+- Kuhn, Kacker and Lei, [Practical Combinatorial Testing](https://csrc.nist.gov/pubs/sp/800/142/final), NIST SP 800-142, DOI `10.6028/NIST.SP.800-142`. The [report](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-142.pdf) separates input coverage from checking results (§2.2) and describes constraints (§3.3.1). The [three-switch example](pairwise.md) is a small constructed case, not a measured defect rate.
+- NIST/SEMATECH engineering statistics handbook: [half of a three-factor design](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3341.htm), [confounding](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3343.htm) and [mirror-image foldover](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3381.htm). These are connected sections of the same handbook. The [importer timings](aliasing.md) illustrate its column relationships, not the real cost of any texture operation.
+- [Randomized blocks](https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm) group comparable runs around a nuisance factor such as the machine. Blocking can address a known source of variation; it cannot make two identical prediction patterns distinguishable.
+
 ## More examples
 
 [Game Production Engineering](https://guykisel.github.io/game-production-engineering/) applies related questions to studio workflows. [Lintpile](https://github.com/guykisel/lintpile) is a static analysis project. These related projects are places to explore applications, not independent evaluations of this collection.
