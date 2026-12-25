@@ -16,6 +16,13 @@ A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. A
 | The reply never arrived. Is it safe to try again? | [Separate attempts from effects](retries.md) |
 | Nobody edited the file. Why did its bytes change? | [Compare Git attributes and Perforce file types](policy.md) |
 
+## Following data through a system
+
+- [Check a CSV round trip](csv.md) when a missing answer becomes a blank one.
+- [Trace a warning to the right file](prefix.md) when two paths become one.
+- [Compare staged and working files](staged.md) when the same size check gives opposite answers.
+- [Replay cache requests](eviction.md) when two teams share storage.
+
 ## Designing a test
 
 [Four runs can cover every pair of settings](pairwise.md) and still leave [two explanations for a slowdown](aliasing.md). Follow the same example from software testing into experimental design.

@@ -7,8 +7,8 @@ edit_uri = "edit/main/docs/"
 copyright = 'Guy Kisel · Independent research · <a href="https://github.com/guykisel/knowledge#credits">Credits</a>'
 nav = [
   { "Home" = "index.md" },
-  { "Comparing evidence" = ["counts.md", "selection.md", "time.md"] },
-  { "Systems that change" = ["recovery.md", "retries.md", "policy.md"] },
+  { "Comparing evidence" = ["counts.md", "selection.md", "csv.md", "prefix.md", "staged.md", "time.md"] },
+  { "Systems that change" = ["recovery.md", "retries.md", "policy.md", "eviction.md"] },
   { "Designing tests" = ["pairwise.md", "aliasing.md", "oracles.md", "metamorphic.md"] },
   { "Investigating failures" = ["reduction.md", "bisect.md", "intermittent.md"] },
   { "Research methods" = ["analogies.md", "questions.md"] },
