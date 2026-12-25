@@ -27,4 +27,4 @@ The kiosk saw the same timeout in both. Printing again solves one case and may p
 
 For a controlled check, interrupt confirmation after recording a booking. Repeat the original request, then make a separate purchase with similar details. Verify that the first purchase wasn’t duplicated and the second wasn’t suppressed. If the service forgets past identifiers after a time limit, repeat on either side of that limit.
 
-[Comparing lists with duplicates](counts.md) · [Recovery after a booking](recovery.md)
+[What a passing rerun tells you](intermittent.md) · [Comparing lists with duplicates](counts.md) · [Recovery after a booking](recovery.md)

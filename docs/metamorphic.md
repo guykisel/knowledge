@@ -37,4 +37,6 @@ The [SQLancer project](https://github.com/sqlancer/sqlancer) describes a related
 
 Use a fixed snapshot. A sale between two live queries can change membership without either query being wrong. Check whether the groups are supposed to overlap, too. An item can belong to both the refrigerated and fragile categories.
 
+To [shrink the stock report](reduction.md), keep only the unknown row. The two-way sum is then zero while the total is one. An empty input loses that disagreement.
+
 [Other ways to check an unfamiliar answer](oracles.md) · [SQLite expressions](https://www.sqlite.org/lang_expr.html) · [Research library](sources.md)

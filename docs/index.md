@@ -22,6 +22,12 @@ A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. A
 
 If you don’t know the right answer, [compare two route planners](oracles.md) or [look for a missing row by changing the calculation](metamorphic.md).
 
+## Investigating a failure
+
+- [Shrink a failing input](reduction.md) without accepting an unrelated error as the answer.
+- [Find the change that introduced a problem](bisect.md) with Git or Perforce P4. One deliberately wrong result moves the apparent boundary in an eight-commit example.
+- [Decide what a rerun can establish](intermittent.md). Ten labels from one roll of paper can tell you less than ten labels from ten rolls.
+
 ## How ideas travel
 
 - [Testing an analogy](analogies.md) takes a puzzle designer’s question into an equipment rental shop.

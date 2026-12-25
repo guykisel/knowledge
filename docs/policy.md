@@ -21,4 +21,4 @@ If a build skips work whenever the source file revision is unchanged, ask whethe
 
 A parser that normalizes both line endings may produce the same output. A tool that embeds the file verbatim may not. Rebuilding everything whenever any policy changes can be expensive; ignoring a relevant conversion can return stale results.
 
-[Selection rules](selection.md) · [Testing an analogy](analogies.md) · [Build invalidation](https://guykisel.github.io/game-production-engineering/terms/invalidation/)
+[Finding the first affected revision](bisect.md) · [Selection rules](selection.md) · [Testing an analogy](analogies.md) · [Build invalidation](https://guykisel.github.io/game-production-engineering/terms/invalidation/)

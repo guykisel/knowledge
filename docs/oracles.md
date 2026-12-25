@@ -23,6 +23,8 @@ Comparing implementations is called **differential testing**. [SQLite’s testin
 
 For the route planners, confirm the service date, time zone, accessibility settings and minimum transfer time. If all agree, ask each planner for a concrete itinerary. A valid 42-minute trip disproves a claim that 47 minutes is the fastest. You still haven’t proved that 42 is optimal.
 
+Once the planners disagree, try [reducing the timetable](reduction.md). Keep the same two arrival times as a starting check. Reject a smaller case where one planner simply fails to load the timetable.
+
 ## A check worth keeping
 
 Keep a small case with a known answer alongside checks that relate several runs. A program that always reports “no journey” can satisfy a weak rule that adding a service never makes a trip slower, especially if the comparison skips missing results. Include a case where adding the first usable train must turn “no journey” into a specific arrival time.

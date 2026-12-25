@@ -25,6 +25,6 @@ If C becomes mandatory too, a miss on B still rules out using the fast check alo
 
 If the question is instead “What fraction of future faults will we catch?”, this exercise is inadequate. The faults were selected because the team already knew about them. Choosing the most revealing blank to fill won’t turn them into a representative sample. Even the broader suite can miss a fault.
 
-For an intermittent result, repeat under comparable conditions before treating a single run as a reliable distinction. Track which cases actually executed, not just the number of green runs.
+For an [intermittent result](intermittent.md), repeat under comparable conditions before treating a single run as a reliable distinction. Track which cases actually executed, not just the number of green runs.
 
 [Comparing identities](counts.md) · [What selection misses](selection.md) · [Test selection in game development](https://guykisel.github.io/game-production-engineering/game/test-selection/)

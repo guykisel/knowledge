@@ -10,6 +10,7 @@ nav = [
   { "Comparing evidence" = ["counts.md", "selection.md", "time.md"] },
   { "Systems that change" = ["recovery.md", "retries.md", "policy.md"] },
   { "Designing tests" = ["pairwise.md", "aliasing.md", "oracles.md", "metamorphic.md"] },
+  { "Investigating failures" = ["reduction.md", "bisect.md", "intermittent.md"] },
   { "Research methods" = ["analogies.md", "questions.md"] },
   { "Research library" = "sources.md" },
   { "About" = "about.md" },
