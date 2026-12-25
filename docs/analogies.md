@@ -21,6 +21,8 @@ The designer may know exactly which doors a player must open. The workshop may n
 
 The comparison suggests **reachability** as a question: starting from a given state, is there an allowed sequence of actions that reaches the goal? For a small example, enumerate the choices. For software, [Hypothesis stateful testing](https://hypothesis.readthedocs.io/en/latest/stateful.html) can generate sequences of operations and check conditions along the way. A successful sample doesn’t exhaust the possible sequences.
 
+A [route planner](oracles.md) provides another example. Adding an option can’t delay the earliest possible arrival, but it can change which trip is cheapest. Name the goal before borrowing a rule.
+
 ## A second application
 
 Choose a [rollback procedure](recovery.md). Write down what it must preserve. Walk through the upgrade one step at a time and ask after each step whether that goal is still reachable. If the answer changes, identify the action that changed it. Check whether an independent recovery route was left out of the model.

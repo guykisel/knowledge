@@ -20,6 +20,8 @@ A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. A
 
 [Four runs can cover every pair of settings](pairwise.md) and still leave [two explanations for a slowdown](aliasing.md). Follow the same example from software testing into experimental design.
 
+If you don’t know the right answer, [compare two route planners](oracles.md) or [look for a missing row by changing the calculation](metamorphic.md).
+
 ## How ideas travel
 
 - [Testing an analogy](analogies.md) takes a puzzle designer’s question into an equipment rental shop.

@@ -34,6 +34,8 @@ SELECT 'extra', id FROM (
 
 Expected rows, in either order: `missing 12` and `extra 11`. Replace both occurrences of `EXCEPT ALL` with `EXCEPT`. The missing order remains visible, but the extra copy disappears.
 
+A different problem occurs when a filter silently omits [records with unknown status](metamorphic.md).
+
 ## Transferring the check to test reports
 
 Compare the planned test cases with the cases that actually ran, including the target and configuration in each identity. Keep the result out of that identity. Otherwise, a change from pass to fail looks like one missing test and one new test.

@@ -24,7 +24,7 @@ A table with this property is a **covering array** of strength two. The strength
 - A crash occurs whenever resizing and compression are both enabled, regardless of mipmaps. Run D exercises that condition.
 - The smallest image turns black only when all three switches are on. None of the four runs exercises that condition. If all three are on in the shipping preset, test that preset explicitly.
 
-Even the right row won’t reveal a black image if the check only looks for a crash. Record the effective settings and inspect the result that matters.
+Even the right row won’t reveal a black image if the check only looks for a crash. Record the effective settings and inspect the result that matters. The [test oracle](oracles.md) is what tells you whether that result is acceptable.
 
 ## When a row is impossible
 

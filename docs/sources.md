@@ -28,6 +28,13 @@ These are starting points for checking specific claims. The examples in this col
 - NIST/SEMATECH engineering statistics handbook: [half of a three-factor design](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3341.htm), [confounding](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3343.htm) and [mirror-image foldover](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3381.htm). These are connected sections of the same handbook. The [importer timings](aliasing.md) illustrate its column relationships, not the real cost of any texture operation.
 - [Randomized blocks](https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm) group comparable runs around a nuisance factor such as the machine. Blocking can address a known source of variation; it cannot make two identical prediction patterns distinguishable.
 
+## Checking answers without a complete reference result
+
+- Segura, Fraser, Sánchez and Ruiz-Cortés, [A Survey on Metamorphic Testing](https://eprints.whiterose.ac.uk/id/eprint/110335/), DOI `10.1109/TSE.2016.2532875`. The [author manuscript](https://eprints.whiterose.ac.uk/id/eprint/110335/1/segura16-tse.pdf) describes designing follow-up inputs around necessary properties. The [journey examples](oracles.md) distinguish a property of the requested optimum from a property of any route.
+- [How SQLite Is Tested](https://sqlite.org/testing.html), SQL Logic Test section. The project describes cross-engine comparisons. Agreement doesn’t establish that two implementations are independent or that they meet a particular user’s requirements.
+- Rigger and Su, [Finding Bugs in Database Systems via Query Partitioning](https://doi.org/10.1145/3428279), abstract consulted. The [SQLancer project description](https://github.com/sqlancer/sqlancer/tree/a513c87781ed879e5aae6bc78f8b6c6056bd7a99) describes the three-way version. These describe the same research line, not independent replications.
+- SQLite’s [expression rules](https://www.sqlite.org/lang_expr.html) explain what `NULL` does in the [stock report](metamorphic.md). The example checks one report, not the database engine. A count comparison is weaker than comparing the underlying rows.
+
 ## More examples
 
 [Game Production Engineering](https://guykisel.github.io/game-production-engineering/) applies related questions to studio workflows. [Lintpile](https://github.com/guykisel/lintpile) is a static analysis project. These related projects are places to explore applications, not independent evaluations of this collection.
