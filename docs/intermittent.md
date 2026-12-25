@@ -1,8 +1,8 @@
-# What a passing rerun tells you
+# Intermittent failures: what a passing rerun tells you
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/knowledge/edit/main/docs/intermittent.md)</span>
 
-A label printer cuts off the last line of an address once, then prints the same order correctly. The good label gets the parcel out the door. It doesn’t explain the bad one.
+An **intermittent failure** appears on some attempts but not others under apparently similar conditions. A label printer cuts off the last line of an address once, then prints the same order correctly. The good label gets the parcel out the door. It doesn’t explain the bad one.
 
 ## Ten chances to miss a failure
 
