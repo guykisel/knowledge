@@ -1,0 +1,25 @@
+# Applied Curiosity
+
+> <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/knowledge/edit/main/docs/index.md)</span>
+
+A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. Another gets nothing. How would you spot that mistake in a test report?
+
+[Comparing lists when the totals agree](counts.md) starts with a packing list and ends with a database query you can try.
+
+## Questions to start with
+
+| What happened? | What to investigate |
+| --- | --- |
+| The test passed. Did it run on the change that mattered? | [Follow the selection rules](selection.md) |
+| The alarm arrived early. Why was the fix still late? | [Work back from the deadline](time.md) |
+| We restored the backup. What happened to the last booking? | [Find the point where recovery changed](recovery.md) |
+| The reply never arrived. Is it safe to try again? | [Separate attempts from effects](retries.md) |
+| Nobody edited the file. Why did its bytes change? | [Compare Git attributes and Perforce file types](policy.md) |
+
+## How ideas travel
+
+- [Testing an analogy](analogies.md) takes a puzzle designer’s question into an equipment rental shop.
+- [Choosing the next observation](questions.md) asks which of four missing measurements is worth paying for.
+- [Research library](sources.md) lists sources, what they establish and where the examples go beyond them.
+
+[About this collection](about.md) · [Game Production Engineering](https://guykisel.github.io/game-production-engineering/) · [Lintpile](https://github.com/guykisel/lintpile)

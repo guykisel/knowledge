@@ -1,0 +1,47 @@
+[project]
+site_name = "Applied Curiosity"
+site_url = "https://guykisel.github.io/knowledge/"
+site_description = "Guy Kisel’s research library on how ideas travel between fields, with worked examples and checks you can try."
+repo_url = "https://github.com/guykisel/knowledge"
+edit_uri = "edit/main/docs/"
+copyright = 'Guy Kisel · Independent research · <a href="https://github.com/guykisel/knowledge#credits">Credits</a>'
+nav = [
+  { "Home" = "index.md" },
+  { "Comparing evidence" = ["counts.md", "selection.md", "time.md"] },
+  { "Systems that change" = ["recovery.md", "retries.md", "policy.md"] },
+  { "Research methods" = ["analogies.md", "questions.md"] },
+  { "Research library" = "sources.md" },
+  { "About" = "about.md" },
+]
+
+[project.theme]
+font = false
+features = ["content.action.edit", "navigation.top", "navigation.tracking", "search.highlight", "toc.follow"]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+tables = {}
+attr_list = {}
+toc = { permalink = true }
+"pymdownx.striphtml" = {strip_comments = true}
+
+[project.plugins.gh-admonitions]
+
+[project.plugins.tags]
+listings = false
