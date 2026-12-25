@@ -24,4 +24,4 @@ In Git, `:sample.bin` selects the stage-zero index entry. The example assumes an
 
 In Perforce P4, opening a file for edit does not freeze its contents. A local check of opened files answers a workspace question. To review a shelf, identify the shelf version and inspect its contents, not a developer’s current copy. Check whether the shelf changed during review. [P4 shelves and pending changes](https://guykisel.github.io/game-production-engineering/terms/p4-shelves/) explains the distinction.
 
-[Finding the first affected change](bisect.md) · [Research library](sources.md)
+[When file comparison misses a change](filecmp.md) · [Finding the first affected change](bisect.md) · [Research library](sources.md)

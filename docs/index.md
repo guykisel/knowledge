@@ -21,6 +21,8 @@ A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. A
 - [Check a CSV round trip](csv.md) when a missing answer becomes a blank one.
 - [Trace a warning to the right file](prefix.md) when two paths become one.
 - [Compare staged and working files](staged.md) when the same size check gives opposite answers.
+- [Compare files after a same-size edit](filecmp.md) when an old result survives a deep comparison.
+- [Resume a paged report](cursor.md) when several entries share a timestamp or arrive late.
 - [Replay cache requests](eviction.md) when two teams share storage.
 
 ## Designing a test

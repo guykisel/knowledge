@@ -23,4 +23,4 @@ Use a common time reference for appointments. For elapsed time inside one proces
 
 A system that blocks invalid work automatically can prevent waste even when nobody can fix the input in time. Report the two outcomes separately: did the bad job start, and did the replacement meet the deadline?
 
-[Checking which work gets examined](selection.md) · [Choosing what to measure next](questions.md)
+[When a timestamp skips records](cursor.md) · [Checking which work gets examined](selection.md) · [Choosing what to measure next](questions.md)
