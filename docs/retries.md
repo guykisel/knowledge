@@ -1,8 +1,8 @@
-# One request, two attempts, how many effects?
+# When is it safe to retry a request?
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/knowledge/edit/main/docs/retries.md)</span>
 
-A timeout says the caller stopped waiting. It leaves open whether the operation happened.
+A **retry** is another attempt to carry out the same request. A timeout says the caller stopped waiting. It leaves open whether the operation happened.
 
 ## The last ticket in a printer
 
