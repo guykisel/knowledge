@@ -34,6 +34,8 @@ These are starting points for checking specific claims. The examples in this col
 - [How SQLite Is Tested](https://sqlite.org/testing.html), SQL Logic Test section. The project describes cross-engine comparisons. Agreement doesn’t establish that two implementations are independent or that they meet a particular user’s requirements.
 - Rigger and Su, [Finding Bugs in Database Systems via Query Partitioning](https://doi.org/10.1145/3428279), abstract consulted. The [SQLancer project description](https://github.com/sqlancer/sqlancer/tree/a513c87781ed879e5aae6bc78f8b6c6056bd7a99) describes the three-way version. These describe the same research line, not independent replications.
 - SQLite’s [expression rules](https://www.sqlite.org/lang_expr.html) explain what `NULL` does in the [stock report](metamorphic.md). The example checks one report, not the database engine. A count comparison is weaker than comparing the underlying rows.
+- [Ruff RUF015](https://docs.astral.sh/ruff/rules/unnecessary-iterable-allocation-for-first-element/) documents the change in evaluation and exception type in the [animation importer](repair.md). The command and input comparisons use Ruff 0.17.8 and CPython 3.12.9.
+- Pham and colleagues, [Verification Loops in Agentic Workflows](https://arxiv.org/html/2612.35337v1), preprint, sections 7–8. Their experiments distinguish checking the same starting answers from generating fresh ones. On 100 arithmetic problems, four policies scored 97 correct each. Validation used 200 calls against 100 for one pass and triggered no repairs. This sample does not establish equivalent performance or predict results on code.
 
 ## Simplifying and isolating failures
 

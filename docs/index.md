@@ -31,6 +31,8 @@ A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. A
 
 If you don’t know the right answer, [compare two route planners](oracles.md) or [look for a missing row by changing the calculation](metamorphic.md).
 
+[Try an automatic fix on an animation importer](repair.md). A broken first frame hides the difference between two implementations. A broken second frame reveals it.
+
 ## Investigating a failure
 
 - [Shrink a failing input](reduction.md) without accepting an unrelated error as the answer.
