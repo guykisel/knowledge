@@ -19,6 +19,8 @@ The pickup shelf held five bags at noon. Over the next ten minutes the kitchen a
 
 A stock can end where it started even if everything in it changes. Start with five bags, collect all five and replace them with five others. Two photos showing five bags each can’t tell you [which orders are still waiting](counts.md "Count order identifiers, not just bags, to find the customer who was missed.").
 
+In “acceptance rate,” the denominator might be invitations rather than minutes. [Compare the two uses of rate](denominator.md#what-goes-below-the-line).
+
 ## Counter or gauge?
 
 In [Prometheus](https://prometheus.io/docs/concepts/metric_types/), a **gauge** can go down as well as up. Use one for bags on the shelf. A **counter** accumulates events until it resets. Separate counters for additions and collections let you distinguish a busy interval from a quiet one even when the gauge ends where it started. Account for resets before subtracting readings.

@@ -7,6 +7,7 @@ edit_uri = "edit/main/docs/"
 copyright = 'Guy Kisel · Independent research · <a href="https://github.com/guykisel/knowledge#credits">Credits</a>'
 nav = [
   { "Home" = "index.md" },
+  { "Words and concepts" = ["meanings.md", "denominator.md"] },
   { "Following work" = ["boundary.md", "flows.md", "queues.md", "feedback.md"] },
   { "Comparing evidence" = ["distinctions.md", "waiting.md", "counts.md", "selection.md", "csv.md", "prefix.md", "staged.md", "filecmp.md", "time.md", "cursor.md"] },
   { "Systems that change" = ["recovery.md", "retries.md", "policy.md", "eviction.md"] },

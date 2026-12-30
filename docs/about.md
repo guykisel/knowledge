@@ -10,6 +10,8 @@ Start with the example. Identify the decision, then change one condition. If the
 
 The [research library](sources.md) links to public sources and explains which claims they support. A worked example illustrates a mechanism. It doesn’t measure how common the problem is or establish a universal rule.
 
+[Find related meanings](meanings.md) when a familiar word seems to be answering the wrong question.
+
 ## How entries get here
 
 An idea belongs here when it can be explained with public evidence or a self-contained example. Entries should identify assumptions, include a way to challenge the explanation, and distinguish observations from proposals. Links to related projects follow the application rather than duplicating their manuals.

@@ -6,6 +6,8 @@ A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. A
 
 [Comparing lists when the totals agree](counts.md) starts with a packing list and ends with a database query you can try.
 
+[Find a word with several meanings](meanings.md) · [Follow an idea from a simple example to a harder problem](meanings.md#build-up-to-a-harder-problem)
+
 ## Questions to start with
 
 | What happened? | What to investigate |

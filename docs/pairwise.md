@@ -19,6 +19,8 @@ Pick any two columns of switches and read down. You’ll find `00`, `01`, `10` a
 
 A table with this property is a **covering array** of strength two. The strength counts how many columns you can choose while retaining every combination of values. It says nothing about how many faults you’ll find.
 
+[What counts as 100% coverage?](denominator.md#the-same-question-in-testing "Every pair is present, but half of the complete configurations are missing.")
+
 ## Two defects to try
 
 - A crash occurs whenever resizing and compression are both enabled, regardless of mipmaps. Run D exercises that condition.
