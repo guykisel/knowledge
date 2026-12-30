@@ -10,6 +10,8 @@ A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. A
 
 | What happened? | What to investigate |
 | --- | --- |
+| Two shapes use the same parts. Are they interchangeable? | [Find what the measurement leaves out](distinctions.md) |
+| A perfect forecast is coming. Should we wait? | [Price the information and check the deadline](waiting.md) |
 | The test passed. Did it run on the change that mattered? | [Follow the selection rules](selection.md) |
 | The alarm arrived early. Why was the fix still late? | [Work back from the deadline](time.md) |
 | We restored the backup. What happened to the last booking? | [Find the point where recovery changed](recovery.md) |
