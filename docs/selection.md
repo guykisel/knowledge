@@ -2,7 +2,7 @@
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/knowledge/edit/main/docs/selection.md)</span>
 
-A successful check tells you about the inputs it examined. To find an omission, start with a list that didn’t come from the checker.
+A successful check tells you about [the inputs it examined](distinctions.md "Even a complete list of inputs may leave out a relationship the test should check."). To find an omission, start with a list that didn’t come from the checker.
 
 ## A translation that never reaches review
 

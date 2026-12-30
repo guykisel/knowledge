@@ -2,7 +2,7 @@
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/knowledge/edit/main/docs/questions.md)</span>
 
-If several explanations fit the evidence, look for an observation that would change what you do next.
+If several explanations fit the evidence, look for [an observation that would change what you do next](waiting.md "Even a decisive answer may arrive after the chance to act has passed.").
 
 ## One afternoon in a test lab
 

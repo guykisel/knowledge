@@ -18,6 +18,10 @@ A warehouse ships twelve boxes for twelve orders. One customer gets two boxes. A
 | The reply never arrived. Is it safe to try again? | [Separate attempts from effects](retries.md) |
 | Nobody edited the file. Why did its bytes change? | [Compare Git attributes and Perforce file types](policy.md) |
 
+## Following one order through a café
+
+The kitchen is finished. The customer is still waiting. [Where does “done” happen?](boundary.md "Ready on the shelf and collected by the customer are different finish lines.") Follow the bags to see [why the shelf fills](flows.md "Eight added and six collected means two more waiting, whatever the starting count."), how [a queue forms](queues.md "The same six customers can wait very different times depending on when they arrive.") and when [a correction makes things worse](feedback.md "The cook can start a second batch before seeing the effect of the first.").
+
 ## Following data through a system
 
 - [Check a CSV round trip](csv.md) when a missing answer becomes a blank one.

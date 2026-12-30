@@ -13,7 +13,7 @@ A print shop accepts replacement artwork until 3:00 p.m. Two hypothetical checks
 | “Invalid artwork” | 2:42 | 21 min | 3:03 | −3 min |
 | Names the page and font | 2:49 | 8 min | 2:57 | 3 min |
 
-The later alert works in this example. If the replacement upload waits five minutes in a queue, both miss the cutoff. A faster check, a clearer message and a reserved upload slot address different delays.
+The later alert works in this example. If the replacement upload waits five minutes in a [queue](queues.md#three-clocks "Time waiting to start counts against the deadline even if the upload itself is fast."), both miss the cutoff. A faster check, a clearer message and a reserved upload slot address different delays.
 
 The [Google SRE monitoring chapter](https://sre.google/sre-book/monitoring-distributed-systems/) asks whether an alert warrants urgent action. To apply that question to a build failure, give someone only the information available when the alert arrived. Which input can they correct? Can they submit and confirm the replacement before the next build starts?
 

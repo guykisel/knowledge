@@ -4,6 +4,14 @@
 
 These are starting points for checking specific claims. The examples in this collection are invented unless identified otherwise. A product manual establishes behavior within its documented scope, not how often a problem occurs.
 
+## Following work
+
+- **Start with the picture.** [Donella Meadows on leverage points](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/) uses a bathtub to connect levels, flows, delays and feedback. Change the [boundary](boundary.md) before choosing what to count. The essay’s ordering of interventions isn’t a universal ranking.
+- **Compare vocabulary.** Wikipedia’s [stock and flow](https://en.wikipedia.org/wiki/Stock_and_flow), [queueing theory](https://en.wikipedia.org/wiki/Queueing_theory) and [feedback](https://en.wikipedia.org/wiki/Feedback) entries lead into economics, operations research and control. For the narrower meanings of counter and gauge in [the shelf example](flows.md), use the [Prometheus documentation](https://prometheus.io/docs/concepts/metric_types/).
+- **Work through the mathematics.** [Larson and Odoni, section 4.4](https://web.mit.edu/urban_or_book/www/book/chapter4/4.4.html) connects average time and number in a system. Compare the [two arrival patterns](queues.md) before using an average to describe an individual wait.
+- **Watch a class.** MIT OpenCourseWare’s [System Dynamics: Systems Thinking and Modeling for a Complex World](https://ocw.mit.edu/courses/res-15-004-system-dynamics-systems-thinking-and-modeling-for-a-complex-world-january-iap-2020/) includes session videos. Try drawing the [two café loops](feedback.md) with the delay marked.
+- **Compare production choices.** [AWS on timeouts, retries and backoff](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) explains how repeated attempts can increase load. [Google on handling overload](https://sre.google/sre-book/handling-overload/) discusses when trying another server helps. Neither establishes why a particular request was slow.
+
 ## Evidence and measurement
 
 - [Poole and Mackworth, The Value of Information and Control](https://artint.info/3e/html/ArtInt3e.Ch12.S4.html). Compare the best decisions with and without an observation. The [class booking](waiting.md) changes the available actions separately.

@@ -14,7 +14,7 @@ Nine of the twelve orders match exactly. Here are the last three:
 | 11 | 1 | 2 | One extra |
 | 12 | 1 | 0 | One missing |
 
-A total loses identity. A set keeps identity but loses repetition. A **multiset** keeps both. That matters even if every order appears: shipping two units of A and one of B instead of one A and two Bs preserves both the total and the set of product names.
+[A total loses identity.](distinctions.md "Counting parts can miss a change in how they fit together.") A set keeps identity but loses repetition. A **multiset** keeps both. That matters even if every order appears: shipping two units of A and one of B instead of one A and two Bs preserves both the total and the set of product names.
 
 ## Try the two directions
 

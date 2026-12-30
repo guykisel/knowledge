@@ -2,7 +2,7 @@
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/knowledge/edit/main/docs/recovery.md)</span>
 
-Restoring a reservation system can reopen the desk and lose a booking at the same time. Test the promise made to the customer, including the bookings confirmed after the backup.
+Restoring a reservation system can reopen the desk and lose a booking at the same time. Test the [promise made to the customer](boundary.md "Reopening the desk and honoring existing bookings are different definitions of recovery."), including the bookings confirmed after the backup.
 
 ## A ferry reservation
 

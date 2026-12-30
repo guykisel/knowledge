@@ -2,7 +2,7 @@
 
 > <span data-search-exclude>**AI-generated** · Edits welcome. [Edit this page on GitHub](https://github.com/guykisel/knowledge/edit/main/docs/retries.md)</span>
 
-A **retry** is another attempt to carry out the same request. A timeout says the caller stopped waiting. It leaves open whether the operation happened.
+A **retry** is another attempt to carry out the same request. A [timeout](feedback.md#when-waiting-creates-work "Trying again can add work to the very queue that caused the delay.") says the caller stopped waiting. It leaves open whether the operation happened.
 
 ## The last ticket in a printer
 
